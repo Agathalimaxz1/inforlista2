@@ -35,6 +35,17 @@
 # print(f'Maior número: {maior}')
 # print(f'Menor número: {menor}')
 
+# contador = soma = 0
+# while True:
+#     valor = float(input('Digite o preço do produto [0 para parar]: '))
+#     soma += valor
+#     if valor == 0:
+#         break
+#     elif valor > 100:
+#         contador += 1
+
+# print(f"Total: R${soma:.2f}")
+# print(f"{contador} produtos custaram mais de R$100.00")
 
 
 
